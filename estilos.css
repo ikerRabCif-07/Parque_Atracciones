@@ -196,7 +196,17 @@ h3 {
     font-size: 1.15rem;
     line-height: 1.2;
     letter-spacing: -.03em;
-    margin: 6px 0 12px;
+    margin: 6px 0 0;
+}
+
+.cola, .aviso-colas {
+    font-size: .88rem;
+    margin: 4px 0 12px;
+    color: var(--petroleo);
+}
+
+.cola {
+    font-weight: 600;
 }
 
 article button {

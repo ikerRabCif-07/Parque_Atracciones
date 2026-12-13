@@ -20,6 +20,9 @@ function crearTarjeta(atraccion) {
     const boton = tarjeta.querySelector("button");
 
     const reservada = misReservas.has(atraccion.id);
+    tarjeta.querySelector(".cola").textContent = reservada
+        ? "Tu turno: " + (atraccion.reservasSimuladas + 1)
+        : atraccion.reservasSimuladas + " personas en cola";
     if (reservada) boton.textContent = "Ver reserva";
     boton.setAttribute("aria-label", (reservada ? "Ver reserva de " : "Reservar ") + atraccion.nombre);
     boton.addEventListener("click", () => abrirReservas(reservada ? null : atraccion.id));

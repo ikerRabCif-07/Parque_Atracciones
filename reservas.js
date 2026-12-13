@@ -6,8 +6,8 @@ const vacio = document.querySelector(".sin-reservas");
 function mostrarReserva(reserva) {
     const tarjeta = plantilla.content.cloneNode(true);
     tarjeta.querySelector("h2").textContent = reserva.nombre;
-    tarjeta.querySelector("p").textContent = reserva.tipo;
-    tarjeta.querySelector("strong").textContent = "1";
+    tarjeta.querySelector("p").textContent = reserva.tipo + " · " + reserva.reservasSimuladas + " personas delante";
+    tarjeta.querySelector("strong").textContent = reserva.reservasSimuladas + 1;
     return tarjeta;
 }
 
