@@ -8,6 +8,18 @@ function mostrarReserva(reserva) {
     tarjeta.querySelector("h2").textContent = reserva.nombre;
     tarjeta.querySelector("p").textContent = reserva.tipo + " · " + reserva.reservasSimuladas + " personas delante";
     tarjeta.querySelector("strong").textContent = reserva.reservasSimuladas + 1;
+    const boton = tarjeta.querySelector(".cancelar");
+    boton.setAttribute("aria-label", "Cancelar reserva de " + reserva.nombre);
+    boton.addEventListener("click", () => {
+        if (!window.confirm("¿Cancelar tu reserva de " + reserva.nombre + "?")) return;
+        try {
+            cancelarReserva(reserva.id);
+            cargarReservas();
+        } catch {
+            estado.hidden = false;
+            estado.textContent = "No se pudo cancelar la reserva. Inténtalo de nuevo.";
+        }
+    });
     return tarjeta;
 }
 

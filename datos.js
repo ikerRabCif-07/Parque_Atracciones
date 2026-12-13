@@ -181,20 +181,19 @@ const archivoLocal = location.protocol === "file:";
 
 function leerReservas() {
     const guardadas = JSON.parse(localStorage.getItem(clave) || "[]");
-    const ids = Array.isArray(guardadas) ? guardadas : [];
+    let ids = Array.isArray(guardadas) ? guardadas : [];
 
     // Los archivos locales pueden tener almacenamiento separado por página.
     if (archivoLocal && location.hash.startsWith("#reservas=")) {
-        ids.unshift(...location.hash.slice(10).split(",").map(Number));
+        ids = location.hash.slice(10).split(",").map(Number);
+        localStorage.setItem(clave, JSON.stringify(ids.filter(Number.isInteger)));
+        history.replaceState(null, "", location.href.split("#")[0]);
     }
 
     const reservas = [...new Set(ids)]
         .map(id => atracciones.find(item => item.id === id))
         .filter(Boolean);
 
-    if (archivoLocal && location.hash.startsWith("#reservas=")) {
-        localStorage.setItem(clave, JSON.stringify(reservas.map(item => item.id)));
-    }
     return reservas;
 }
 
@@ -206,7 +205,12 @@ function guardarReserva(id) {
     }
 }
 
+function cancelarReserva(id) {
+    const ids = leerReservas().filter(item => item.id !== id).map(item => item.id);
+    localStorage.setItem(clave, JSON.stringify(ids));
+}
+
 function rutaLocal(pagina, reservas) {
-    if (!archivoLocal || !reservas.length) return pagina;
+    if (!archivoLocal) return pagina;
     return pagina + "#reservas=" + reservas.map(item => item.id).join(",");
 }

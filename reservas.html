@@ -74,6 +74,19 @@
                 margin: 0;
             }
 
+            .cancelar {
+                grid-column: 1 / -1;
+                background: #fff1ed;
+                color: #983b2d;
+                border: 1px solid #efb3a6;
+                font-size: .95rem;
+            }
+
+            .cancelar:hover, .cancelar:active {
+                background: #983b2d;
+                color: white;
+            }
+
             .turno {
                 text-align: center;
                 background: var(--crema);
@@ -116,6 +129,7 @@
                         <p></p>
                     </div>
                     <div class="turno">Turno <strong></strong></div>
+                    <button class="cancelar" type="button">Cancelar reserva</button>
                 </article>
             </template>
 
