@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Mis reservas | NovaQueue</title>
+        <link rel="stylesheet" href="estilos.css">
+        <script src="datos.js" defer></script>
+        <script src="reservas.js" defer></script>
+        <style>
+            body {
+                min-height: 100dvh;
+            }
+
+            header a {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                min-height: 44px;
+                color: var(--petroleo);
+                font-weight: 600;
+                text-decoration: none;
+            }
+
+            .portada {
+                padding: 28px 0 56px;
+            }
+
+            .sin-reservas {
+                margin-top: -28px;
+                padding: 32px 20px 24px;
+                border-radius: 22px;
+                background: white;
+                text-align: center;
+                box-shadow: 0 4px 16px #10494d10;
+            }
+
+            .sin-reservas h2 {
+                display: block;
+                margin: 14px 0 8px;
+                font-size: 1.3rem;
+            }
+
+            .sin-reservas a {
+                display: block;
+                margin-top: 24px;
+                padding: 13px;
+                border-radius: 40px;
+                background: var(--petroleo);
+                color: white;
+                font-weight: 700;
+                text-decoration: none;
+            }
+
+            .sin-reservas a:hover,
+            .sin-reservas a:active {
+                background: var(--tinta);
+            }
+
+            #reservas {
+                margin-top: -28px;
+                padding-bottom: 24px;
+            }
+
+            #reservas article {
+                grid-template-columns: 1fr auto;
+                align-items: center;
+                padding: 20px;
+                gap: 12px;
+            }
+
+            #reservas h2 {
+                font-size: 1.15rem;
+                margin: 0;
+            }
+
+            .turno {
+                text-align: center;
+                background: var(--crema);
+                border-radius: 16px;
+                padding: 10px 16px;
+                font-size: .85rem;
+            }
+
+            .turno strong {
+                display: block;
+                font-size: 1.6rem;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="ancho fila">
+                <a href="index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 12H4m7-7-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    Volver
+                </a>
+                <span class="marca">NovaQueue</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="portada">
+                <h1 class="ancho">Mis <em>reservas</em></h1>
+            </div>
+
+            <p class="ancho" id="estado" role="status">Consultando tus reservas…</p>
+            <div class="ancho lista" id="reservas"></div>
+            <p class="ancho" id="aviso" hidden>Turnos simulados. Las reservas solo se guardan en este navegador.</p>
+            <template id="reserva">
+                <article>
+                    <div>
+                        <h2></h2>
+                        <p></p>
+                    </div>
+                    <div class="turno">Turno <strong></strong></div>
+                </article>
+            </template>
+
+            <section class="ancho sin-reservas" hidden>
+                <svg width="100" height="100" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="48" fill="var(--crema)"/>
+                    <g transform="rotate(-15 50 50)" stroke="currentColor" stroke-width="3">
+                        <path d="M16 30H84V43a7 7 0 0 0 0 14V70H16V57a7 7 0 0 0 0-14Z" fill="#75daca"/>
+                        <path d="M62 30V70" stroke-dasharray="5 5"/>
+                        <path d="M31 45H51M31 55H45"/>
+                    </g>
+                </svg>
+                <h2>Aún no tienes reservas</h2>
+                <p>Elige una atracción y reserva tu primer turno.</p>
+                <a href="index.html">Ver atracciones</a>
+            </section>
+        </main>
+    </body>
+</html>

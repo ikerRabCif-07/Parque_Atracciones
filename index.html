@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Atracciones | NovaQueue</title>
+        <link rel="stylesheet" href="estilos.css">
+        <script src="datos.js" defer></script>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+            <defs>
+                <g id="car">
+                    <path d="M-16 -15h32v20h-32z" fill="#11565b" stroke="none" stroke-width="1"/>
+                    <path d="M-11 -12h9v13h-9zM2 -12h9v13h-9z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M-19 -14q19 -16 38 0zM-18 2h36l-4 11h-28z" fill="currentColor" stroke="none" stroke-width="1"/>
+                </g>
+
+                <g id="wheel">
+                    <g transform="rotate(0)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(22.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(45)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(67.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(90)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(112.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(135)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(157.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(180)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(202.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(225)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(247.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(270)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(292.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(315)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <g transform="rotate(337.5)">
+                        <path d="M0 0V-101" fill="none" stroke="#fff9df" stroke-width="2"/>
+                    </g>
+                    <circle r="66" fill="none" stroke="#f77359" stroke-width="4"/>
+                    <circle r="95" fill="none" stroke="#f77359" stroke-width="4"/>
+                    <circle r="101" fill="none" stroke="#f77359" stroke-width="4"/>
+                    <path d="M-51 152L0 0 51 152" fill="none" stroke="#11565b" stroke-width="10"/>
+                    <circle cx="0" cy="0" r="20" fill="#f77359"/>
+                    <circle cx="0" cy="0" r="13" fill="#ffbd40"/>
+                    <g transform="rotate(0)">
+                        <g color="#f77359">
+                            <use href="#car" transform="translate(0 -101) rotate(0)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(30)">
+                        <g color="#ffbd40">
+                            <use href="#car" transform="translate(0 -101) rotate(-30)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(60)">
+                        <g color="#22958c">
+                            <use href="#car" transform="translate(0 -101) rotate(-60)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(90)">
+                        <g color="#f77359">
+                            <use href="#car" transform="translate(0 -101) rotate(-90)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(120)">
+                        <g color="#ffbd40">
+                            <use href="#car" transform="translate(0 -101) rotate(-120)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(150)">
+                        <g color="#22958c">
+                            <use href="#car" transform="translate(0 -101) rotate(-150)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(180)">
+                        <g color="#f77359">
+                            <use href="#car" transform="translate(0 -101) rotate(-180)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(210)">
+                        <g color="#ffbd40">
+                            <use href="#car" transform="translate(0 -101) rotate(-210)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(240)">
+                        <g color="#22958c">
+                            <use href="#car" transform="translate(0 -101) rotate(-240)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(270)">
+                        <g color="#f77359">
+                            <use href="#car" transform="translate(0 -101) rotate(-270)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(300)">
+                        <g color="#ffbd40">
+                            <use href="#car" transform="translate(0 -101) rotate(-300)"/>
+                        </g>
+                    </g>
+                    <g transform="rotate(330)">
+                        <g color="#22958c">
+                            <use href="#car" transform="translate(0 -101) rotate(-330)"/>
+                        </g>
+                    </g>
+                </g>
+
+                <g id="train">
+                    <g transform="translate(0 0)">
+                        <circle cx="6" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M6 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="6" cy="-6" r="5" fill="#11565b"/>
+                        <circle cx="21" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M21 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="21" cy="-6" r="5" fill="#11565b"/>
+                        <path d="M-2 -19h34l-4 11H2z" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                        <path d="M0 -14h30" fill="none" stroke="#f77359" stroke-width="4"/>
+                    </g>
+                    <g transform="translate(34 0)">
+                        <circle cx="6" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M6 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="6" cy="-6" r="5" fill="#11565b"/>
+                        <circle cx="21" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M21 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="21" cy="-6" r="5" fill="#11565b"/>
+                        <path d="M-2 -19h34l-4 11H2z" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                        <path d="M0 -14h30" fill="none" stroke="#f77359" stroke-width="4"/>
+                    </g>
+                    <g transform="translate(68 0)">
+                        <circle cx="6" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M6 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="6" cy="-6" r="5" fill="#11565b"/>
+                        <circle cx="21" cy="-24" r="5" fill="#11565b"/>
+                        <path d="M21 -12v-9l-7 -10" fill="none" stroke="#11565b" stroke-width="3"/>
+                        <circle cx="21" cy="-6" r="5" fill="#11565b"/>
+                        <path d="M-2 -19h34l-4 11H2z" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                        <path d="M0 -14h30" fill="none" stroke="#f77359" stroke-width="4"/>
+                    </g>
+                </g>
+
+                <g id="coaster">
+                    <path d="M0 193.11719204620857V310l25 -100.88280795379143" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M25 179.11314152303987V310l25 -114.88685847696013" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M50 157.83593192454325V310l25 -136.16406807545675" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M75 132.0934694199627V310l25 -161.9065305800373" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M100 105.28292970301564V310l25 -188.71707029698436" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M125 80.9424402487115V310l25 -213.0575597512885" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M150 62.284161476149045V310l25 -231.71583852385095" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M175 51.770385060861386V310l25 -242.22961493913863" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M200 50.78859076244184V310l25 -243.21140923755814" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M225 59.468343797358216V310l25 -234.53165620264178" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M250 76.66419640464201V310l25 -217.335803595358" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M275 100.10685004691295V310l25 -193.89314995308706" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M300 126.70262970626672V310l25 -167.29737029373328" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M325 152.9417493162715V310l25 -141.0582506837285" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M350 175.36149044632688V310l25 -118.63850955367312" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M375 191.00316957449286V310l25 -102.99683042550714" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M400 197.80258899110282V310l25 -96.19741100889718" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M-25 198C76 198 88 50 190 50S304 198 405 198" fill="none" stroke="#11565b" stroke-width="17"/>
+                    <path d="M-25 198C76 198 88 50 190 50S304 198 405 198" fill="none" stroke="#fff9df" stroke-width="11"/>
+                    <path d="M-25 198C76 198 88 50 190 50S304 198 405 198" fill="none" stroke="#11565b" stroke-width="12" stroke-dasharray="3 7"/>
+                    <path d="M-25 198C76 198 88 50 190 50S304 198 405 198" fill="none" stroke="#f77359" stroke-width="5"/>
+                    <use href="#train" transform="translate(235 68) rotate(44)"/>
+                </g>
+
+                <g id="cloud">
+                    <path d="M0 0q1 -16 21 -15a25 25 0 0 1 48 2q20 -5 26 13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                </g>
+
+                <g id="trees">
+                    <circle cx="-10" cy="250" r="26" fill="#22958c"/>
+                    <circle cx="11" cy="233" r="30" fill="#22958c"/>
+                    <circle cx="32" cy="244" r="34" fill="#22958c"/>
+                    <circle cx="53" cy="227" r="38" fill="#22958c"/>
+                    <circle cx="74" cy="238" r="26" fill="#22958c"/>
+                    <circle cx="95" cy="249" r="30" fill="#22958c"/>
+                    <circle cx="116" cy="232" r="34" fill="#22958c"/>
+                    <circle cx="137" cy="243" r="38" fill="#22958c"/>
+                    <circle cx="158" cy="226" r="26" fill="#22958c"/>
+                    <circle cx="179" cy="237" r="30" fill="#22958c"/>
+                    <circle cx="200" cy="248" r="34" fill="#22958c"/>
+                    <circle cx="221" cy="231" r="38" fill="#22958c"/>
+                    <circle cx="242" cy="242" r="26" fill="#22958c"/>
+                    <circle cx="263" cy="225" r="30" fill="#22958c"/>
+                    <circle cx="284" cy="236" r="34" fill="#22958c"/>
+                    <circle cx="305" cy="247" r="38" fill="#22958c"/>
+                    <circle cx="326" cy="230" r="26" fill="#22958c"/>
+                    <circle cx="347" cy="241" r="30" fill="#22958c"/>
+                    <circle cx="368" cy="224" r="34" fill="#22958c"/>
+                    <circle cx="389" cy="235" r="38" fill="#22958c"/>
+                    <circle cx="410" cy="246" r="26" fill="#22958c"/>
+                    <circle cx="431" cy="229" r="30" fill="#22958c"/>
+                    <circle cx="0" cy="264" r="25" fill="#11565b"/>
+                    <circle cx="21" cy="241" r="25" fill="#11565b"/>
+                    <circle cx="42" cy="251" r="25" fill="#11565b"/>
+                    <circle cx="63" cy="261" r="25" fill="#11565b"/>
+                    <circle cx="84" cy="238" r="25" fill="#11565b"/>
+                    <circle cx="105" cy="248" r="25" fill="#11565b"/>
+                    <circle cx="126" cy="258" r="25" fill="#11565b"/>
+                    <circle cx="147" cy="235" r="25" fill="#11565b"/>
+                    <circle cx="168" cy="245" r="25" fill="#11565b"/>
+                    <circle cx="189" cy="255" r="25" fill="#11565b"/>
+                    <circle cx="210" cy="232" r="25" fill="#11565b"/>
+                    <circle cx="231" cy="242" r="25" fill="#11565b"/>
+                    <circle cx="252" cy="252" r="25" fill="#11565b"/>
+                    <circle cx="273" cy="262" r="25" fill="#11565b"/>
+                    <circle cx="294" cy="239" r="25" fill="#11565b"/>
+                    <circle cx="315" cy="249" r="25" fill="#11565b"/>
+                    <circle cx="336" cy="259" r="25" fill="#11565b"/>
+                    <circle cx="357" cy="236" r="25" fill="#11565b"/>
+                    <circle cx="378" cy="246" r="25" fill="#11565b"/>
+                    <circle cx="399" cy="256" r="25" fill="#11565b"/>
+                    <circle cx="420" cy="233" r="25" fill="#11565b"/>
+                    <circle cx="441" cy="243" r="25" fill="#11565b"/>
+                </g>
+
+                <g id="tent">
+                    <path d="M0 0v-30l30 8 -30 9M-93 72H93v100H-93z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M-84 72h21v100h-21z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M-36 72h21v100h-21z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M12 72h21v100h-21z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M60 72h21v100h-21z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M-114 80Q-40 50 0 0Q40 50 114 80Z" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                    <path d="M0 0L-112 80h28z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M0 0L-56 80h28z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M0 0L0 80h28z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M0 0L56 80h28z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M-29 172Q0 24 29 172" fill="#11565b" stroke="none" stroke-width="1"/>
+                </g>
+
+                <g id="swing">
+                    <path d="M-16 250L-9 0H9L16 250" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                    <path d="M-84 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#22958c">
+                        <use href="#car" transform="translate(-46 92) scale(.65)"/>
+                    </g>
+                    <path d="M-63 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#ffbd40">
+                        <use href="#car" transform="translate(-25 92) scale(.65)"/>
+                    </g>
+                    <path d="M-42 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#f77359">
+                        <use href="#car" transform="translate(-4 92) scale(.65)"/>
+                    </g>
+                    <path d="M-21 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#22958c">
+                        <use href="#car" transform="translate(17 92) scale(.65)"/>
+                    </g>
+                    <path d="M0 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#ffbd40">
+                        <use href="#car" transform="translate(38 92) scale(.65)"/>
+                    </g>
+                    <path d="M21 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#f77359">
+                        <use href="#car" transform="translate(59 92) scale(.65)"/>
+                    </g>
+                    <path d="M42 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#22958c">
+                        <use href="#car" transform="translate(80 92) scale(.65)"/>
+                    </g>
+                    <path d="M63 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#ffbd40">
+                        <use href="#car" transform="translate(101 92) scale(.65)"/>
+                    </g>
+                    <path d="M84 0l38 92" fill="none" stroke="#11565b" stroke-width="2"/>
+                    <g color="#f77359">
+                        <use href="#car" transform="translate(122 92) scale(.65)"/>
+                    </g>
+                    <path d="M-100 0Q0 -92 100 0v15H-100Z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <path d="M0 -43L-96 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="-86" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L-72 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="-62" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L-48 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="-38" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L-24 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="-14" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L0 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="10" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L24 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="34" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L48 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="58" cy="8" r="4" fill="#ffbd40"/>
+                    <path d="M0 -43L72 0h13z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <circle cx="82" cy="8" r="4" fill="#ffbd40"/>
+                </g>
+
+                <g id="waves">
+                    <path d="M-10 183q25 -20 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0v90h-460z" fill="#89e7dc" stroke="none" stroke-width="1"/>
+                    <path d="M-10 208q25 -20 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0v90h-460z" fill="#26bdbb" stroke="none" stroke-width="1"/>
+                    <path d="M-10 233q25 -20 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0v90h-460z" fill="#14758b" stroke="none" stroke-width="1"/>
+                </g>
+
+                <g id="boat">
+                    <path d="M-110 0Q0 36 110 0L75 55H-75Z" fill="#f77359" stroke="#11565b" stroke-width="5"/>
+                    <path d="M0 0V-140" fill="none" stroke="#11565b" stroke-width="6"/>
+                    <path d="M-7 -130L-84 -12H-7ZM8 -110L83 -12H8Z" fill="#fff9df" stroke="none" stroke-width="1"/>
+                    <path d="M0 -140l46 10 -46 13Z" fill="#f77359" stroke="none" stroke-width="1"/>
+                    <circle cx="-62" cy="32" r="6" fill="#ffbd40"/>
+                    <circle cx="-37" cy="32" r="6" fill="#ffbd40"/>
+                    <circle cx="-12" cy="32" r="6" fill="#ffbd40"/>
+                    <circle cx="13" cy="32" r="6" fill="#ffbd40"/>
+                    <circle cx="38" cy="32" r="6" fill="#ffbd40"/>
+                    <circle cx="63" cy="32" r="6" fill="#ffbd40"/>
+                </g>
+
+                <g id="slide">
+                    <path d="M92 29V240M122 29V240M302 102V240" fill="none" stroke="#11565b" stroke-width="8"/>
+                    <path d="M55 15H178C431 15 421 104 217 104S-34 180 181 200" fill="none" stroke="#d34e35" stroke-width="45"/>
+                    <path d="M55 15H178C431 15 421 104 217 104S-34 180 181 200" fill="none" stroke="#ffbd40" stroke-width="38"/>
+                    <path d="M55 15H178C431 15 421 104 217 104S-34 180 181 200" fill="none" stroke="#fff9df" stroke-width="7"/>
+                    <use href="#waves" transform=""/>
+                </g>
+
+                <g id="tower">
+                    <path d="M-15 255V0h30v255" fill="#f77359" stroke="#11565b" stroke-width="5"/>
+                    <path d="M-12 0l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 30l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 60l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 90l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 120l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 150l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 180l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-12 210l24 30h-24l24 -30" fill="none" stroke="#fff9df" stroke-width="3"/>
+                    <path d="M-54 15h108L0 -9zM-53 86h106v19H-53z" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                    <circle cx="-45" cy="66" r="6" fill="#11565b"/>
+                    <path d="M-45 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="-30" cy="66" r="6" fill="#11565b"/>
+                    <path d="M-30 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="-15" cy="66" r="6" fill="#11565b"/>
+                    <path d="M-15 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="0" cy="66" r="6" fill="#11565b"/>
+                    <path d="M0 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="15" cy="66" r="6" fill="#11565b"/>
+                    <path d="M15 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="30" cy="66" r="6" fill="#11565b"/>
+                    <path d="M30 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                    <circle cx="45" cy="66" r="6" fill="#11565b"/>
+                    <path d="M45 86v-15" fill="none" stroke="#11565b" stroke-width="11"/>
+                </g>
+
+                <g id="star">
+                    <path d="M0 -12 Q2 -2 10 0 Q2 2 0 12 Q-2 2 -10 0 Q-2 -2 0 -12" fill="#ffbd40" stroke="none" stroke-width="1"/>
+                </g>
+
+                <g id="ticket">
+                    <path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4ZM15 5v3m0 2v4m0 2v3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                </g>
+            </defs>
+        </svg>
+
+        <header>
+            <div class="ancho fila">
+                <span class="marca">
+                    <svg aria-hidden="true" viewBox="0 0 62 54">
+                        <circle cx="31" cy="28" r="25" fill="#ffebae"/>
+                        <path d="M3 32Q14 5 24 21Q40 -11 58 32Q32 61 3 32" fill="#5dc3ac" stroke="none" stroke-width="1"/>
+                        <path d="M4 28Q18 47 57 23" fill="none" stroke="#11565b" stroke-width="4"/>
+                        <path d="M4 25Q18 44 57 20" fill="none" stroke="#ffbd40" stroke-width="4"/>
+                        <use href="#star" transform="translate(16 8) scale(.65)"/>
+                    </svg>
+                    NovaQueue
+                </span>
+                <button id="mis-reservas" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <use href="#ticket" transform=""/>
+                    </svg>
+                    Mis reservas
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="portada">
+                <div class="ancho fila">
+                    <div>
+                        <h1>Disfruta del parque<br>sin esperar <em>colas</em></h1>
+                        <p>Elige tu atracción y reserva tu turno.</p>
+                    </div>
+                    <svg class="parque" aria-hidden="true" viewBox="0 0 600 280">
+                        <circle cx="345" cy="124" r="94" fill="#ffdb77"/>
+                        <use href="#cloud" transform="translate(107 103)"/>
+                        <use href="#cloud" transform="translate(469 68) scale(.8)"/>
+                        <path d="M10 280Q160 20 277 199Q387 53 600 256V280" fill="#7bcec0" stroke="none" stroke-width="1"/>
+                        <use href="#wheel" transform="translate(383 143) scale(.98)"/>
+                        <use href="#tent" transform="translate(499 167) scale(.76)"/>
+                        <use href="#coaster" transform="translate(345 77) scale(-.86 .9)"/>
+                        <use href="#trees" transform="translate(40 43) scale(1.34 1)"/>
+                        <use href="#star" transform="translate(221 49)"/>
+                        <use href="#star" transform="translate(91 165) scale(.7)"/>
+                        <use href="#star" transform="translate(250 68) scale(.6)"/>
+                    </svg>
+                </div>
+            </section>
+
+            <section class="ancho catalogo">
+                <h2>Atracciones <span id="total"></span></h2>
+                <p id="estado" role="status">Cargando atracciones...</p>
+                <div class="lista"></div>
+            </section>
+        </main>
+
+        <template id="tarjeta">
+            <article>
+                <div class="info">
+                    <span class="tipo"></span>
+                    <h3></h3>
+                    <button type="button">
+                        <svg aria-hidden="true" viewBox="0 0 24 24">
+                            <use href="#ticket" transform=""/>
+                        </svg>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+        </template>
+
+        <template id="vista-1">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#88d7ec"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#coaster" transform="translate(0 11)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-2">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#wheel" transform="translate(209 134) scale(.94)"/>
+                <use href="#tent" transform="translate(59 165) scale(.65)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-3">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#93e1d6"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#slide" transform="translate(0 42)"/>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-4">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#b9c9f3"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#swing" transform="translate(181 78) rotate(-8)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-5">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffcf98"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                <use href="#tower" transform="translate(200 15)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-6">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#88d7ec"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#boat" transform="translate(205 157) rotate(-9)"/>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-7">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="270" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                <use href="#tent" transform="translate(200 49)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-8">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#b9c9f3"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#coaster" transform="translate(0 11)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-9">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffcf98"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#wheel" transform="translate(209 134) scale(.94)"/>
+                    <use href="#tent" transform="translate(59 165) scale(.65)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-10">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#88d7ec"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#boat" transform="translate(205 157) rotate(-9)"/>
+                </g>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-11">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#slide" transform="translate(0 42)"/>
+                </g>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-12">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#93e1d6"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#swing" transform="translate(181 78) rotate(-8)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-13">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#b9c9f3"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                    <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                    <use href="#tower" transform="translate(200 15)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-14">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffcf98"
+            >
+                <circle cx="147" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                    <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                    <use href="#tent" transform="translate(200 49)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-15">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#coaster" transform="translate(0 11)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-16">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#93e1d6"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#boat" transform="translate(205 157) rotate(-9)"/>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-17">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#b9c9f3"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#wheel" transform="translate(209 134) scale(.94)"/>
+                <use href="#tent" transform="translate(59 165) scale(.65)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-18">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffcf98"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#swing" transform="translate(181 78) rotate(-8)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-19">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#88d7ec"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#slide" transform="translate(0 42)"/>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-20">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                <use href="#tower" transform="translate(200 15)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-21">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#93e1d6"
+            >
+                <circle cx="300" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <use href="#tent" transform="translate(57 146) scale(.6)"/>
+                <use href="#tent" transform="translate(349 141) scale(.7)"/>
+                <use href="#tent" transform="translate(200 49)"/>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-22">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffcf98"
+            >
+                <circle cx="100" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#coaster" transform="translate(0 11)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-23">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#88d7ec"
+            >
+                <circle cx="100" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#boat" transform="translate(205 157) rotate(-9)"/>
+                </g>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-24">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#ffc3a0"
+            >
+                <circle cx="100" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#wheel" transform="translate(209 134) scale(.94)"/>
+                    <use href="#tent" transform="translate(59 165) scale(.65)"/>
+                </g>
+                <use href="#trees" transform=""/>
+            </svg>
+        </template>
+
+        <template id="vista-25">
+            <svg
+                class="vista"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                viewBox="0 0 400 240"
+                style="background:#93e1d6"
+            >
+                <circle cx="100" cy="87" r="55" fill="#ffe091"/>
+                <use href="#cloud" transform="translate(23 65) scale(.86)"/>
+                <use href="#cloud" transform="translate(299 97) scale(.9)"/>
+                <path d="M0 176Q85 56 194 171Q336 28 400 150V260H0" fill="#66bdb0" stroke="none" stroke-width="1"/>
+                <path d="M0 183Q93 111 207 196Q325 100 400 180V260H0" fill="#22958c" stroke="none" stroke-width="1"/>
+                <g transform="translate(400 0) scale(-1 1)">
+                    <use href="#slide" transform="translate(0 42)"/>
+                </g>
+                <use href="#waves" transform=""/>
+            </svg>
+        </template>
+
+        <footer>
+            <span class="marca">
+                <svg aria-hidden="true" viewBox="0 0 62 54">
+                    <circle cx="31" cy="28" r="25" fill="#ffebae"/>
+                    <path d="M3 32Q14 5 24 21Q40 -11 58 32Q32 61 3 32" fill="#5dc3ac" stroke="none" stroke-width="1"/>
+                    <path d="M4 28Q18 47 57 23" fill="none" stroke="#11565b" stroke-width="4"/>
+                    <path d="M4 25Q18 44 57 20" fill="none" stroke="#ffbd40" stroke-width="4"/>
+                    <use href="#star" transform="translate(16 8) scale(.65)"/>
+                </svg>
+                NovaQueue
+            </span>
+        </footer>
+    </body>
+</html>
